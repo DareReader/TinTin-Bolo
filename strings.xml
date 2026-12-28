@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">BoloAgent</string>
+    <string name="settings_title">Agent Settings</string>
+</resources>
